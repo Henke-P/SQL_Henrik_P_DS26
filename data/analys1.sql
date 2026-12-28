@@ -24,3 +24,6 @@ ORDER BY TotalSumCategory DESC
 
 SELECT SUM(LineTotal) AS TotalAll
 FROM Sales.SalesOrderDetail;
+
+
+
