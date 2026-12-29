@@ -1,3 +1,7 @@
+
+USE AdventureWorks2025
+
+
 SELECT
     YEAR(soh.OrderDate)  AS OrderYear,
     MONTH(soh.OrderDate) AS OrderMonth,

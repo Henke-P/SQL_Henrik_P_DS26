@@ -1,4 +1,7 @@
 
+USE AdventureWorks2025
+
+
 SELECT * FROM Sales.SalesOrderDetail 
 SELECT * FROM Sales.SalesOrderHeader  
 SELECT * FROM Sales.SalesTerritory  
