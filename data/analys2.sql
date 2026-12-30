@@ -20,3 +20,5 @@ SELECT
     MIN(OrderDate) AS FörstaOrder,
     MAX(OrderDate) AS SistaOrder
 FROM Sales.SalesOrderHeader;
+
+select * from sales.SalesOrderHeader

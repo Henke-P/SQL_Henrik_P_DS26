@@ -18,3 +18,6 @@ INNER JOIN Sales.SalesTerritory AS ST
     on soh.TerritoryID = ST.TerritoryID
 GROUP BY ST.Name
 ORDER BY SalesAmount DESC
+
+
+
